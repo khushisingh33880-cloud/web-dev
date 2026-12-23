@@ -32,4 +32,7 @@
         color: aliceblue;
         background-color: rgb(29, 155, 240);;
       }
+     div{
      
+      box-shadow: 5px 1px 6px rgba(0, 0, 0, 0.5);
+     }
