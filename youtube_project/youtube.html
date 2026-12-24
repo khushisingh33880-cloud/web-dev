@@ -1,18 +1,55 @@
 <!DOCTYPE html>
 <html>
   <head>
-  <title> youtube.com</title>
-  <style>
-    .thumbnail{
-      width: 300px;
+<style>
+  .first_thumbnail{
+    width: 315px;
+  }
+  p{
+    width: 250px;
+  }
+  .first,.second{
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 15px;
     }
     .searchbar{
-      font-size: 20px;
+      display: block;
     }
-  </style>
+    .channel1{
+      width: 40px;
+      border-radius: 18px;
+    
+    }
+    .first_info{
+gap:12px;
+display: flex;
+align-items: flex-start;
+    }
+</style>
   </head>
   <body>
-    <img class="thumbnail" src="thumbnails/thumbnail-1.webp">
-  <input class="searchbar" type="text" placeholder="Search">
+    <input class="searchbar" type="text" placeholder="Search">
+  <div class="first">
+
+    <div> <img class="first_thumbnail" src="../channels_photo.html/thumbnail-1 (1).webp"> </div>
+
+    <div> 
+
+      <div> <img class="channel1" src="../channels_photo.html/channel-1.jpeg"> </div>
+     
+      <div  class="first_info">
+<p> Talking Tech and AI with Google CEO Sundar Pichai! </p>
+    <p> Marques Brownlee </p>
+    <p> 3.4M views &#183; 6 months ago </p>
+     </div>  </div>
+  </div>  
+ 
+  <div class="second">
+     <img class="first_thumbnail" src="../channels_photo.html/thumbnail-2.webp">
+    <p> Try Not To Laugh Challenge #9</p>
+    <p> Markiplier </p>
+    <p> 19M views &#183; 4 years ago </p>
+  </div>
   </body>
 </html>
